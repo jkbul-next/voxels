@@ -1,4 +1,5 @@
 import voxels.app as app
 
 def main() -> None:
-    app.App().run()
+    app_inst = app.App()
+    app_inst.run()

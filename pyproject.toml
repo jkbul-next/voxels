@@ -2,12 +2,13 @@
 name = "voxels"
 version = "0.1.0"
 description = "indescribable"
-readme = "README.md"
 authors = [
     { name = "me", email = "my email" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "glfw>=2.11.0",
+]
 
 [project.scripts]
 voxels = "voxels:main"
@@ -15,3 +16,12 @@ voxels = "voxels:main"
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.pyright]
+typeCheckingMode = "strict"
+pythonVersion = "3.14"
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.414",
+]
