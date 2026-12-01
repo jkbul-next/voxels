@@ -13,6 +13,9 @@ class Window:
             None,
         )
 
+        glfw.window_hint(glfw.CONTEXT_VERSION_MAJOR, 3)
+        glfw.window_hint(glfw.CONTEXT_VERSION_MINOR, 3)
+
         if not handle:
             raise RuntimeError("could not create window")
 
